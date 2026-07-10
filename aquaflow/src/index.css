@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-surface: #f8fafb;
+  --color-brand-on-surface: #191c1d;
+
+  --color-brand-primary: #00685d;
+  --color-brand-primary-container: #008376;
+
+  --color-brand-outline-variant: #bcc9c6;
+
+  --color-brand-inverse-surface: #191c1d;
+  --color-brand-inverse-on-surface: #ffffff;
+
+  --color-brand-on-background: #191c1d;
+}
